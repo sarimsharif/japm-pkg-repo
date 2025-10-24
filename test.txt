@@ -1,0 +1,1 @@
+This is just a test file created for the development and testing of JAPM (Just A Package Manager). If you are just a normal user, please ignore this file.
